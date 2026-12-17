@@ -10,7 +10,7 @@ Abre **`RPA Extractor.exe`**, que está en la carpeta principal del proyecto:
 
 ```
 RPA Extractor.exe   ← doble clic aquí
-runtime/            ← dependencias; debe quedar junto al .exe
+runtime/            ← dependencias
 ```
 
 No hace falta instalar Python ni nada más. La carpeta `runtime/` contiene
